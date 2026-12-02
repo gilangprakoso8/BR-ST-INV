@@ -1,0 +1,20 @@
+{
+  "name": "BR-STOCK-SYS",
+  "version": "1.0.0",
+  "description": "Aplikasi untuk menganalisis data saham indonesia menggunakan Ai",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": [],
+  "author": "Mohammad Gilang Prakoso",
+  "dependencies": {
+    "csv-parse": "^7.0.3",
+    "dotenv": "^18.0.10",
+    "mysql2": "^3.25.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
