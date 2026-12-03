@@ -137,3 +137,17 @@ CREATE TABLE IF NOT EXISTS stock_screener_index_map (
         ON UPDATE CASCADE
         ON DELETE CASCADE
 );
+
+-- -------------------------------------------------
+ALTER TABLE stock_daily_prices
+    ADD COLUMN api_unix_date BIGINT UNSIGNED null COMMENT 'Tanggal perdagangan',
+    ADD COLUMN lot BIGINT UNSIGNED null COMMENT 'Lembar Saham Dalam lot 1 x 100',
+    ADD COLUMN foreign_buy DECIMAL(30,2) null COMMENT 'Analisis Transaksi Inverstor asing',
+    ADD COLUMN foreign_sell DECIMAL(30,2) null COMMENT 'Analisis Transaksi Inverstor asing',
+    ADD COLUMN foreign_net DECIMAL(30,2) null COMMENT 'Analisis Transaksi Inverstor asing',
+    ADD COLUMN foreign_flow DECIMAL(30,2) null COMMENT 'Analisis Transaksi Inverstor asing',
+    ADD COLUMN shares_outstanding BIGINT UNSIGNED null COMMENT 'Informasi Jumlah saham',
+    ADD COLUMN dividend DECIMAL(30,4) null COMMENT 'Informasi Jumlah Dividen',
+    ADD COLUMN freq_analyzer DECIMAL(24,12) NULL,
+    ADD COLUMN soxclose DECIMAL(30,2) NULL,
+    ADD COLUMN raw_data JSON NULL;

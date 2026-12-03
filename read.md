@@ -9,3 +9,4 @@
 5. data/imports: menyimpan file hasil export BEI.
 6. Index.js: entry point aplikasi.
 7. database: untuk menyimpan QUERY SQL
+8. Testing: file-file testing
