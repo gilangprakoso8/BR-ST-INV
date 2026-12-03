@@ -10,3 +10,18 @@
 6. Index.js: entry point aplikasi.
 7. database: untuk menyimpan QUERY SQL
 8. Testing: file-file testing
+
+## Tahapan project saat ini
+
+1. data master saham dan klasifikasi
+   (Selesai)
+2. Screener snapshot collector
+   (Selesai)
+3. Daily price API service dan normalizer
+   (Selesai)
+4. Daily price collector dan watchlist
+   (Selesai)
+5. Weekly scheduler
+   (Sedang dikerjakan)
+6. Technical indicator dan stock screening engine
+   (Soon)
