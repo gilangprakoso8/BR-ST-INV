@@ -10,6 +10,7 @@
 6. Index.js: entry point aplikasi.
 7. database: untuk menyimpan QUERY SQL
 8. Testing: file-file testing
+9. Jobs: untuk menyimpan file job scheduler
 
 ## Tahapan project saat ini
 
@@ -22,6 +23,6 @@
 4. Daily price collector dan watchlist
    (Selesai)
 5. Weekly scheduler
-   (Sedang dikerjakan)
+   (Selesai)
 6. Technical indicator dan stock screening engine
-   (Soon)
+   (Sedang di kerjakan)
