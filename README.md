@@ -2,9 +2,11 @@
 
 Hanya projek iseng memanfaatkan kemajuan Ai untuk membuat algoritma analisa saham pribadi.
 
-👨‍💻PM & Code Reviewer: M. Gilang Prakoso
-👨‍💻Developer: CHAT gpt, Claude AI
-👨‍💻Code Reviewer: github copilot
+#### 👨‍💻PM & Code Reviewer: M. Gilang Prakoso
+
+#### 👨‍💻Developer: CHAT gpt, Claude AI
+
+#### 👨‍💻Code Reviewer: github copilot
 
 ## 📁 Penjelasan struktur folder
 
