@@ -48,7 +48,7 @@ Hanya projek iseng memanfaatkan kemajuan Ai untuk membuat algoritma analisa saha
 
 ```mermaid
 flowchart LR
-    A[Daftar Saham aktif / watchlist] --> B[Menarik harga harian]
+    A[Daftar Saham aktif / watchlist] --> B[Menarik harga harian dalam satu tahun]
     B --> C[Memproses indicator saham]
     C --> D[Screening engine / proses analisa]
     D --> E[Hasil Screening]
