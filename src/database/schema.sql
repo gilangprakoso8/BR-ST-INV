@@ -138,6 +138,46 @@ CREATE TABLE IF NOT EXISTS stock_screener_index_map (
         ON DELETE CASCADE
 );
 
+
+CREATE TABLE IF NOT EXISTS stock_technical_indicators (
+    indicator_id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+
+    stock_id BIGINT UNSIGNED NOT NULL,
+    ticker VARCHAR(20) NOT NULL,
+    indicator_date DATE NOT NULL,
+
+    sma_20 DECIMAL(20,6) NULL,
+    sma_50 DECIMAL(20,6) NULL,
+
+    ema_12 DECIMAL(20,6) NULL,
+    ema_26 DECIMAL(20,6) NULL,
+
+    rsi_14 DECIMAL(12,6) NULL,
+
+    macd_line DECIMAL(20,6) NULL,
+    macd_signal DECIMAL(20,6) NULL,
+    macd_histogram DECIMAL(20,6) NULL,
+
+    atr_14 DECIMAL(20,6) NULL,
+
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+        ON UPDATE CURRENT_TIMESTAMP,
+
+    CONSTRAINT uq_technical_ticker_date
+        UNIQUE (ticker, indicator_date),
+
+    CONSTRAINT fk_technical_stock
+        FOREIGN KEY (stock_id)
+        REFERENCES stocks(stock_id)
+        ON UPDATE CASCADE
+        ON DELETE CASCADE,
+
+    INDEX idx_technical_stock_date (stock_id, indicator_date),
+    INDEX idx_technical_date (indicator_date)
+);
+
+
 -- -------------------------------------------------
 ALTER TABLE stock_daily_prices
     ADD COLUMN api_unix_date BIGINT UNSIGNED null COMMENT 'Tanggal perdagangan',

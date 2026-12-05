@@ -11,6 +11,7 @@
 7. database: untuk menyimpan QUERY SQL
 8. Testing: file-file testing
 9. Jobs: untuk menyimpan file job scheduler
+10. indicators: engine teknikal analisis stocks
 
 ## Tahapan project saat ini
 
@@ -24,5 +25,7 @@
    (Selesai)
 5. Weekly scheduler
    (Selesai)
-6. Technical indicator dan stock screening engine
+6. Technical indicator
+   (Selesai)
+7. stock screening engine
    (Sedang di kerjakan)
